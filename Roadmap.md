@@ -7,7 +7,7 @@ Short term targets and milestones:
 * Slightly less simple test: physical intuition (particle dynamics)
 
 2. Proof of concept - time-dependent systems
-* Simple test: pixel density
+* Simple test: pixel density (hurricane tracking)
 * Simple test: economics ticker tracking
 
 **Immediate technical requirements**
