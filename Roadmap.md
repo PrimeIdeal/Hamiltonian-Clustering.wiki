@@ -16,6 +16,7 @@ Outstanding:
 * Understanding how to tune parameters k1, k2
 * Checking contour periodicity
 * Integration module for winding number (MC integration or Gaussian quadrature)
+* Importance sampling for integration module?
 * Target error
 
 Completed:
